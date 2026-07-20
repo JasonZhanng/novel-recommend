@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小说详情 - 卷中阁</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📚</div>
+        <span>卷中阁</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">首页</a>
+        <a href="category.html">分类</a>
+        <a href="ranking.html">排行榜</a>
+        <a href="../index.html#about">关于</a>
+      </nav>
+      <div class="header-right">
+        <button class="theme-toggle" title="切换主题">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="detail-hero">
+    <div class="container">
+      <div class="detail-layout">
+        <div class="detail-cover" id="detail-cover"></div>
+        <div class="detail-info">
+          <h1 id="detail-title"></h1>
+          <div class="author-line" id="detail-author"></div>
+          <div class="detail-tags" id="detail-tags"></div>
+          <div class="detail-meta">
+            <div class="detail-meta-item"><div class="val" id="detail-rating"></div><div class="lbl">评分</div></div>
+            <div class="detail-meta-item"><div class="val" id="detail-readers"></div><div class="lbl">阅读量</div></div>
+            <div class="detail-meta-item"><div class="val" id="detail-status"></div><div class="lbl">状态</div></div>
+            <div class="detail-meta-item"><div class="val" id="detail-words"></div><div class="lbl">字数</div></div>
+          </div>
+          <div class="detail-desc">
+            <h3>📖 内容简介</h3>
+            <p id="detail-summary"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">同类推荐</h2>
+      </div>
+      <div class="novel-grid" id="related-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-copy">© 2026 卷中阁 · Made with ❤️</div>
+    </div>
+  </footer>
+
+  <button class="back-top" title="回到顶部">↑</button>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

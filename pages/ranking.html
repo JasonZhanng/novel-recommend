@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>排行榜 - 卷中阁</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📚</div>
+        <span>卷中阁</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">首页</a>
+        <a href="category.html">分类</a>
+        <a href="ranking.html" class="active">排行榜</a>
+        <a href="../index.html#about">关于</a>
+      </nav>
+      <div class="header-right">
+        <div class="search-box">
+          <input type="text" placeholder="搜索书名或作者...">
+          <button>🔍</button>
+        </div>
+        <button class="theme-toggle" title="切换主题">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>🏆 排行榜</h1>
+      <p>全网热门小说，一榜打尽</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="tabs" id="ranking-tabs"></div>
+      <div class="ranking-list" id="ranking-full-list"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-copy">© 2026 卷中阁 · Made with ❤️</div>
+    </div>
+  </footer>
+
+  <button class="back-top" title="回到顶部">↑</button>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

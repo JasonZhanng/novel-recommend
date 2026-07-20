@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>分类浏览 - 卷中阁</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📚</div>
+        <span>卷中阁</span>
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">首页</a>
+        <a href="category.html" class="active">分类</a>
+        <a href="ranking.html">排行榜</a>
+        <a href="../index.html#about">关于</a>
+      </nav>
+      <div class="header-right">
+        <div class="search-box">
+          <input type="text" placeholder="搜索书名或作者...">
+          <button>🔍</button>
+        </div>
+        <button class="theme-toggle" title="切换主题">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 id="category-title">分类浏览</h1>
+      <p>按分类发现你喜欢的小说类型</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="tabs" id="category-tabs"></div>
+      <div class="filter-bar">
+        <span style="font-size:14px;color:var(--text-muted);">排序：</span>
+        <select class="filter-select" id="category-sort">
+          <option value="default">默认</option>
+          <option value="rating">评分最高</option>
+          <option value="popular">人气最高</option>
+          <option value="newest">最新更新</option>
+        </select>
+      </div>
+      <div class="novel-grid" id="category-novels-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-copy">© 2026 卷中阁 · Made with ❤️</div>
+    </div>
+  </footer>
+
+  <button class="back-top" title="回到顶部">↑</button>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
